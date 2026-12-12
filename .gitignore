@@ -1,0 +1,11 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 插件自己的运行态，绝不入库
+.doubaowork.cn.json
+live-state.json
+# 凭据迁移前的文件备份 / 损坏副本，同样绝不入库
+*.pre-keychain.bak
+*.corrupt-*
